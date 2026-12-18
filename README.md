@@ -2,7 +2,7 @@
 
 Cuaderno y datos del taller de cierre de EstudIA (IA Técnico Intermedio): transfer learning con un modelo de visión de Hugging Face (ConvNeXt-tiny), comparación con CLIP zero-shot, ajuste fino y demo con la cámara en Gradio.
 
-- [Guía web del taller](@@URL@@)
+- [Guía web del taller](https://claude.ai/artifact/1KbQAnz8cXc93dYXrk6zYQ)
 - [Abrir el cuaderno en Google Colab](https://colab.research.google.com/github/Ing-Cristianjm/eafit-taller-gestos-hf/blob/main/Taller_Gestos_estudiante.ipynb)
 - [Descargar el cuaderno (.ipynb)](https://github.com/Ing-Cristianjm/eafit-taller-gestos-hf/releases/latest/download/Taller_Gestos_estudiante.ipynb)
 - [Descargar el PDF](https://github.com/Ing-Cristianjm/eafit-taller-gestos-hf/releases/latest/download/Taller_Gestos_estudiante.pdf)
